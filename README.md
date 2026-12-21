@@ -1,6 +1,6 @@
 # Awesome Red Teaming [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](#license)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
 
 A curated, community-driven list of the **modern AI & agentic red teaming platforms**, **offensive MCP servers**, **battle-tested classic security tools**, **LLM/AI adversarial testing frameworks**, **certifications**, and **learning resources** security practitioners use today.
@@ -500,4 +500,4 @@ Contributions from the security community are warmly welcomed! To keep this list
 
 ## License
 
-To the extent possible under law, the contributors have waived all copyright and related or neighboring rights to this work under the [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/) license.
+This project is licensed under the [MIT License](LICENSE).

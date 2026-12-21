@@ -59,6 +59,7 @@ Tags help you filter tools at a glance:
   - [Specialized Courses & Academies](#specialized-courses--academies)
 - [Part 5: Community Resources, Labs & Frameworks](#part-5-community-resources-labs--frameworks)
   - [Methodologies & Taxonomies](#methodologies--taxonomies)
+  - [Exploit Databases & Vulnerability Feeds](#exploit-databases--vulnerability-feeds)
   - [Knowledge Bases & Cheat Sheets](#knowledge-bases--cheat-sheets)
   - [Labs, Practice Ranges & Benchmarks](#labs-practice-ranges--benchmarks)
   - [Bug Bounty Platforms](#bug-bounty-platforms)
@@ -174,10 +175,13 @@ The battle-tested, daily-driver tools relied on by pentesters, bug bounty hunter
 - [Nuclei](https://github.com/projectdiscovery/nuclei) - Fast, template-driven vulnerability scanner backed by thousands of community YAML templates for CVEs, misconfigurations, and exposures. `OSS` `CI-Ready`
 - [OWASP ZAP](https://github.com/zaproxy/zaproxy) - Free, open-source web application security scanner and intercepting proxy maintained by the OWASP/Checkmarx community. `OSS` `CI-Ready`
 - [SQLmap](https://github.com/sqlmapproject/sqlmap) - Automatic SQL injection detection and database takeover tool supporting all major DBMS engines. `OSS`
+- [testssl.sh](https://github.com/testssl/testssl.sh) - Fast command-line tool for auditing TLS/SSL protocols, ciphers, certificates, and cryptographic flaws on any port. `OSS`
 
 ### Reconnaissance, OSINT & Secret Hunting
 
 - [Amass](https://github.com/owasp-amass/amass) - In-depth attack surface mapping and external asset discovery engine combining passive OSINT and active DNS enumeration. `OSS`
+- [Censys](https://search.censys.io/) - Internet-wide host, certificate, and attack-surface search engine favored alongside Shodan for external reconnaissance. `Freemium`
+- [dnstwist](https://github.com/elceef/dnstwist) - Domain name permutation engine for discovering lookalike domains, phishing infrastructure, and brand squatting. `OSS`
 - [Gitleaks](https://github.com/gitleaks/gitleaks) - Fast secret scanner for detecting hardcoded passwords, API keys, and tokens across git repositories and CI pipelines. `OSS` `CI-Ready`
 - [Httpx](https://github.com/projectdiscovery/httpx) - Multi-purpose HTTP toolkit for probing live hosts, fingerprinting tech stacks, and extracting status/title/TLS metadata at scale. `OSS`
 - [Katana](https://github.com/projectdiscovery/katana) - Next-generation web crawling and spidering framework with headless browser support for modern JavaScript apps. `OSS`
@@ -210,6 +214,7 @@ The battle-tested, daily-driver tools relied on by pentesters, bug bounty hunter
 - [Metasploit Framework](https://github.com/rapid7/metasploit-framework) - World's most widely used exploitation framework with thousands of exploit modules, payloads, auxiliary scanners, and Meterpreter. `OSS`
 - [MITRE Caldera](https://github.com/mitre/caldera) - Automated adversary emulation platform built on MITRE ATT&CK for continuous purple-team validation and autonomous red-team exercises. `OSS` `Self-Hosted`
 - [Mythic](https://github.com/its-a-feature/Mythic) - Cross-platform, collaborative C2 framework using Dockerized polyglot agents (Apollo, Medusa, Poseidon, etc.) and a web UI. `OSS` `Self-Hosted`
+- [RedELK](https://github.com/outflanknl/RedELK) - Red team SIEM and C2 redirector monitoring stack by Outflank for tracking operator actions and spotting blue-team sandboxes. `OSS` `Self-Hosted`
 - [Sliver](https://github.com/BishopFox/sliver) - Cross-platform, open-source adversary emulation and C2 framework by Bishop Fox supporting mTLS, WireGuard, HTTP(S), and DNS implants. `OSS` `Self-Hosted`
 - [VECTR](https://github.com/SecurityRiskAdvisors/VECTR) - Open-source purple team tracking platform mapping red team adversary emulation campaigns directly against blue team detections and MITRE ATT&CK coverage. `OSS` `Self-Hosted`
 
@@ -240,6 +245,7 @@ The battle-tested, daily-driver tools relied on by pentesters, bug bounty hunter
 - [NetExec (nxc)](https://github.com/Pennyw0rth/NetExec) - Actively maintained community successor to CrackMapExec for large-scale Active Directory, SMB, WinRM, LDAP, MSSQL, and SSH assessment. `OSS`
 - [Responder](https://github.com/lgandx/Responder) - LLMNR, NBT-NS, and mDNS poisoner with built-in rogue authentication servers for internal network credential capture. `OSS`
 - [Rubeus](https://github.com/GhostPack/Rubeus) - C# toolset for raw Kerberos interaction, roasting, delegation abuse, and ticket manipulation. `OSS`
+- [SCCMHunter](https://github.com/garrettfoster13/sccmhunter) - Dedicated post-exploitation tool for identifying, profiling, and abusing Microsoft SCCM/MECM infrastructure in enterprise Active Directory networks. `OSS`
 - [Snaffler](https://github.com/SnaffCon/Snaffler) - Hunts accessible Windows SMB shares for hardcoded credentials, configuration files, keys, and sensitive operational data. `OSS`
 
 ### Pivoting, Tunneling & Post-Exploitation
@@ -414,6 +420,12 @@ flowchart LR
 - [OWASP Web Security Testing Guide (WSTG)](https://owasp.org/www-project-web-security-testing-guide/) - Comprehensive open-source web application and API security testing reference.
 - [PTES (Penetration Testing Execution Standard)](http://www.pentest-standard.org/) - Foundational technical guidelines covering pre-engagement through post-exploitation and reporting.
 
+### Exploit Databases & Vulnerability Feeds
+
+- [CISA KEV Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) - Authoritative catalog of vulnerabilities confirmed to be actively exploited in the wild for realistic prioritization.
+- [Exploit-DB / SearchSploit](https://www.exploit-db.com/) - Long-running public archive of proof-of-concept exploits and vulnerable software maintained by OffSec (queryable offline via `searchsploit`).
+- [Nuclei Templates](https://github.com/projectdiscovery/nuclei-templates) - Massive community-curated YAML library of vulnerability checks, CVEs, exposed panels, and misconfigurations for Nuclei. `OSS`
+
 ### Knowledge Bases & Cheat Sheets
 
 - [GTFOBins](https://gtfobins.github.io/) - Curated list of Unix binaries that can be abused to bypass local security restrictions.
@@ -430,6 +442,7 @@ flowchart LR
 - [Gandalf by Lakera](https://gandalf.lakera.ai/) - Free, browser-based prompt injection challenge for building hands-on intuition against progressively hardened LLMs.
 - [GOAD (Game of Active Directory)](https://github.com/Orange-Cyberdefense/GOAD) - Automated, self-hostable vulnerable Active Directory lab environment for practicing AD attacks and defense. `OSS` `Self-Hosted`
 - [Hack The Box](https://www.hackthebox.com/) - Gamified penetration testing and red team training platform featuring machines, Pro Labs, and Academy modules. `Freemium`
+- [Ludus](https://ludus.cloud/) - Self-hosted Proxmox cyber-range automation platform by Bad Sector Labs for deploying realistic AD, EDR, and GOAD red team labs from a single YAML config *(source on [GitLab](https://gitlab.com/badsectorlabs/ludus))*. `OSS` `Self-Hosted`
 - [OWASP Juice Shop](https://github.com/juice-shop/juice-shop) - Intentionally vulnerable modern web app ideal for testing both manual workflows and AI pentesting agents. `OSS` `Self-Hosted`
 - [PortSwigger Web Security Academy](https://portswigger.net/web-security) - Free, world-class interactive web security training and labs created by the makers of Burp Suite.
 - [TryHackMe](https://tryhackme.com/) - Guided, browser-accessible cybersecurity training paths covering pentesting, red teaming, and SOC defense. `Freemium`

@@ -140,6 +140,7 @@ Connect coding assistants and autonomous agents (Claude Code, Cursor, Codex, cus
 
 ### Commercial Autonomous Pentesting & BAS Platforms
 
+- [Barrion](https://barrion.io/ai-pentesting) - Agentic pentesting for web applications and APIs, run on demand or continuously on a schedule. `Commercial` `CI-Ready`
 - [Escape](https://escape.tech/) - Automated API and web application discovery and business-logic security testing platform. `Commercial` `CI-Ready`
 - [Ethiack](https://ethiack.com/) - Autonomous hacking platform combining AI agents with vetted human ethical hackers for continuous pentesting. `Commercial`
 - [Horizon3.ai NodeZero](https://www.horizon3.ai/) - Autonomous internal and external penetration testing platform verifying exploitable enterprise attack paths. `Commercial`
